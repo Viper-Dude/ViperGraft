@@ -8,6 +8,8 @@ move data to another place while the old path keeps working.
 > **Beta software.** 1.0.0-beta.1 is the first public version. Keep a backup of important data, and read the
 > [release notes](docs/RELEASE-NOTES.md) for what has not been tested yet.
 
+<img src="docs/screenshots/create.png" width="700" alt="The Create page of ViperGraft with the list of operations">
+
 ## Features
 
 - Symbolic links, hard links and junctions (Windows), with a preview before anything changes
