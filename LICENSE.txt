@@ -1,0 +1,78 @@
+ViperGraft Freeware Licence
+Version 1.0 (2026-12-26)
+
+Copyright (c) 2026 Viper-Dude. All rights reserved.
+
+USE AT YOUR OWN RISK
+Users are responsible for protecting their data. Backing up important data is strongly recommended.
+The details, and the legal rights that you always keep, are in sections 8 to 10.
+
+This licence covers ViperGraft, including its programs, installers, documentation, name and logo ("the Software").
+By installing or using the Software, you accept these terms. If you do not accept them, do not install or use it.
+
+1. WHAT YOU MAY DO
+
+You may, free of charge:
+  a) install and use the Software for private, non-commercial purposes, on any number of devices that you own or control;
+  b) make copies for your own backup;
+  c) share a link to the official download page.
+
+2. COMMERCIAL USE
+
+Use for business or professional purposes needs explicit written permission from Viper-Dude in advance. This includes any use
+in or for a business or other organisation, at work, in paid work or services for others, and in any other activity intended to
+make money. It applies to a single user or computer as well.
+
+3. REDISTRIBUTION
+
+Unless Viper-Dude has given written permission in advance, you may not:
+  a) publish, upload, share, sell, rent, lend or sublicense the Software or copies of it;
+  b) include it in another product, collection, download site, package repository or device;
+  c) charge money for access to it.
+
+4. OTHER LIMITS
+
+You may not:
+  a) modify the Software, or distribute modified versions of it;
+  b) reverse engineer, decompile or disassemble it, except where the law gives you that right regardless of this licence;
+  c) remove or change copyright, licence or origin notices;
+  d) use the ViperGraft name or logo in a way that suggests approval by Viper-Dude or a connection that does not exist.
+
+5. THIRD-PARTY COMPONENTS
+
+The Software contains components from other authors under their own licences. These are listed in
+THIRD-PARTY-NOTICES.txt. Nothing in this licence limits the rights that those licences give you for those components.
+
+6. OWNERSHIP
+
+The Software is licensed, not sold. Viper-Dude keeps all rights that this licence does not expressly give you.
+Your files, and the links you create with the Software, remain entirely yours.
+
+7. ENDING OF THIS LICENCE
+
+This licence ends automatically if you break its terms. You must then stop using the Software and delete your copies.
+You may end it yourself at any time by uninstalling the Software. Sections 6, 8, 9 and 10 continue to apply.
+
+8. USE AT YOUR OWN RISK, NO WARRANTY
+
+The Software creates, moves, copies and removes files and links. As far as the law allows, you use it at your own risk and are
+responsible for protecting your data, including backups.
+As far as the law allows, the Software is provided "as is" and "as available", without warranty of any kind, express or
+implied, including merchantability, fitness for a particular purpose and non-infringement. There is no promise of support,
+updates or error-free operation.
+
+9. LIMITATION OF LIABILITY
+
+As far as the law allows, Viper-Dude is not liable for any damage that arises from the Software or its use, including lost
+or damaged data, lost profits and interruption of business, even if the possibility of such damage was known.
+
+10. YOUR LEGAL RIGHTS
+
+Nothing in this licence excludes or limits liability, or rights you have as a consumer, where the law does not allow it.
+If one part of this licence is not valid, the other parts continue to apply.
+This licence is governed by Norwegian law. This does not take away any protection that mandatory consumer protection law gives
+you, including the law of the country where you live.
+
+11. CONTACT
+
+For commercial use, redistribution or other permissions: viperdude68@gmail.com
