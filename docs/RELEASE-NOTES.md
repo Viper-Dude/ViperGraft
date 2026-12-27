@@ -31,6 +31,10 @@ The packages are **not digitally signed**. Compare the checksum with `SHA256SUMS
 "Windows protected your PC" from SmartScreen and "Publisher: Unknown" from Windows. The user guide, section 2, explains both. Never turn off a
 protection of Windows for ViperGraft.
 
+## Antivirus notice
+
+At the time of release, the Windows installer was flagged by 1 out of 60 security engines on VirusTotal (SecureAge). This is a suspected false positive, but has not been independently confirmed.
+
 ## .NET on Windows
 
 **On Windows, ViperGraft also needs the .NET 10 Runtime (x64)**, which is free. Get it only from Microsoft:
